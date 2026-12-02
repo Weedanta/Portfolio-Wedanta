@@ -28,7 +28,7 @@ export const Intro = () => {
         className="bg-muted mb-4 w-64 overflow-hidden rounded-full md:w-72"
       >
         <Image
-          src="/img/profile.png"
+          src="/img/profile.webp"
           width={288}
           height={288}
           priority
@@ -52,12 +52,12 @@ export const Intro = () => {
         }}
         className="text-muted-foreground max-w-lg"
       >
-        I&apos;m an Information Technology student from Indonesia with hands-on
-        experience in full-stack web and mobile development, and a growing focus
-        on system analysis and design. I enjoy both building solutions and
-        understanding the bigger picture, from writing code to analyzing
-        requirements and designing systems that work. I&apos;m a CachyOS user
-        BTW.
+        I&apos;m an Information Technology student from Indonesia on the
+        fast-track program, so I&apos;m doing my bachelor&apos;s and
+        master&apos;s back to back. I build full-stack web and mobile apps, and
+        lately I&apos;ve gotten more into system analysis and design: working
+        out what a system actually needs before I write the code for it. Also, I
+        use CachyOS, BTW.
       </motion.p>
       <motion.div
         initial={{ opacity: 1, y: 20 }}

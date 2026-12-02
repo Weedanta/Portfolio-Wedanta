@@ -221,6 +221,28 @@ export const projectsData = [
       github: '#',
     },
   },
+  {
+    image: '/projects/LovinaSky.svg',
+    title: 'Lovina Sky',
+    description:
+      'A property site for Lovina Sky Villas & Residence in North Bali, showing villa clusters and booking site visits.',
+    technologies: ['Next.js', 'TypeScript', 'Tailwind', 'Supabase'],
+    links: {
+      preview: 'https://lovinasky.com',
+      github: '#',
+    },
+  },
+  {
+    image: '/projects/Kawal.svg',
+    title: 'Kawal',
+    description:
+      'Built the backend for a petition platform: ID-verified citizens, petitions, and supporter counts that require an official response at 10,000.',
+    technologies: ['Rust', 'PostgreSQL', 'Redis', 'Gemini API'],
+    links: {
+      preview: 'https://kawal.site',
+      github: 'https://github.com/Weedanta/BE-Kawal',
+    },
+  },
 ] as const;
 
 export const experiencesData = [
@@ -360,6 +382,7 @@ export const skillsData = [
   { name: 'React', icon: <Icons.react className="size-12" /> },
   { name: 'Laravel', icon: <Icons.laravel className="size-12" /> },
   { name: 'Go', icon: <Icons.go className="size-12" /> },
+  { name: 'Rust', icon: <Icons.rust className="size-12" /> },
   { name: 'Python', icon: <Icons.python className="size-12" /> },
   { name: 'Java', icon: <Icons.java className="size-12" /> },
   { name: 'Kotlin', icon: <Icons.kotlin className="size-12" /> },

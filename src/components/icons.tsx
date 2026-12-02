@@ -11,7 +11,13 @@ import {
   Star,
   Sun,
 } from 'lucide-react';
-import { SiCachyos, SiGo, SiKotlin, SiPostgresql } from 'react-icons/si';
+import {
+  SiCachyos,
+  SiGo,
+  SiKotlin,
+  SiPostgresql,
+  SiRust,
+} from 'react-icons/si';
 
 export const Icons = {
   sun: Sun,
@@ -292,6 +298,9 @@ export const Icons = {
   // svg-img-alt audit, so these are hidden from the a11y tree and the label is
   // supplied by the role="img" wrapper in <Skills />.
   go: (props: LucideProps) => <SiGo className={props.className} aria-hidden />,
+  rust: (props: LucideProps) => (
+    <SiRust className={props.className} aria-hidden />
+  ),
   postgres: (props: LucideProps) => (
     <SiPostgresql className={props.className} aria-hidden />
   ),
