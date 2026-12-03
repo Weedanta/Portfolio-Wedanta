@@ -25,15 +25,15 @@ export const Intro = () => {
           duration: 0.2,
         }}
         href="https://github.com/Weedanta"
-        className="bg-muted mb-4 w-64 overflow-hidden rounded-full md:w-72"
+        className="bg-muted mb-4 aspect-square w-64 overflow-hidden rounded-full md:w-72"
       >
         <Image
           src="/img/profile.webp"
           width={288}
           height={288}
           priority
-          sizes="(max-width: 768px) 256px, 288px"
-          className="w-full object-cover"
+          sizes="(max-width: 767px) 256px, 288px"
+          className="size-full object-contain"
           alt="Bagus Wedanta"
         />
       </motion.a>
