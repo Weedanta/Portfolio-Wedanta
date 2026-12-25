@@ -36,17 +36,6 @@ export const projectsData = [
     },
   },
   {
-    image: '/projects/code_camp.png',
-    title: 'Code Camp',
-    description:
-      'An app for bootcamp learning and CV creation to boost skills and support career growth.',
-    technologies: ['HTML', 'PHP', 'JavaScript', 'Tailwind'],
-    links: {
-      preview: '#',
-      github: 'https://github.com/Weedanta/Code-Camp',
-    },
-  },
-  {
     image: '/projects/EM.png',
     title: 'EM UB 2024',
     description:
@@ -69,17 +58,6 @@ export const projectsData = [
     },
   },
   {
-    image: '/projects/fakestore.png',
-    title: 'Fake Store',
-    description:
-      'Built a responsive fake store interface using the Fake Store API to display products dynamically.',
-    technologies: ['Flutter', 'Dart', 'GetX', 'Rest API'],
-    links: {
-      preview: '#',
-      github: 'https://github.com/Weedanta/Aibeecara_Project',
-    },
-  },
-  {
     image: '/projects/game_queue.png',
     title: 'Game Queue',
     description:
@@ -88,17 +66,6 @@ export const projectsData = [
     links: {
       preview: 'https://youtu.be/hwlHg0BkWIM',
       github: 'https://github.com/PressToCode/GameQueue',
-    },
-  },
-  {
-    image: '/projects/rocket.svg',
-    title: 'Nasa Facts',
-    description:
-      'Explore NASA daily space images—new cosmic wonders every day from our vast universe.',
-    technologies: ['Next.js', 'Tailwind', 'Supabase', 'TypeScript'],
-    links: {
-      preview: 'https://nasafacts.my.id',
-      github: 'https://github.com/Weedanta/Tugas-Akhir-TIS',
     },
   },
   {
@@ -241,6 +208,39 @@ export const projectsData = [
     links: {
       preview: 'https://kawal.site',
       github: 'https://github.com/Weedanta/BE-Kawal',
+    },
+  },
+  {
+    image: '/projects/SailToBanyuning.webp',
+    title: 'Sail to Banyuning',
+    description:
+      'A 3D browser game version of my portfolio: sail a ship between islands to explore my work, race, and fight a kraken.',
+    technologies: ['Three.js', 'TypeScript', 'Vite', 'Blender'],
+    links: {
+      preview: 'https://play.baguswedanta.com',
+      github: '#',
+    },
+  },
+  {
+    image: '/projects/TheBold.svg',
+    title: 'The Bold',
+    description:
+      'A perfume catalog with a short scent quiz that matches visitors to a variant, plus ordering through WhatsApp.',
+    technologies: ['Next.js', 'TypeScript', 'Tailwind', 'Supabase'],
+    links: {
+      preview: 'https://bold-parfum.vercel.app',
+      github: 'https://github.com/Weedanta/Bold_Parfum',
+    },
+  },
+  {
+    image: '/projects/UMove.svg',
+    title: 'U-Move',
+    description:
+      'A premium car rental site for Bali with private drivers, published rates, availability by date, and online booking.',
+    technologies: ['Next.js', 'TypeScript', 'Tailwind', 'Supabase'],
+    links: {
+      preview: 'https://umoveid-edo.vercel.app',
+      github: '#',
     },
   },
 ] as const;
