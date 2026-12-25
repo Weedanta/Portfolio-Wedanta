@@ -232,6 +232,17 @@ export const projectsData = [
       github: 'https://github.com/Weedanta/Bold_Parfum',
     },
   },
+  {
+    image: '/projects/UMove.svg',
+    title: 'U-Move',
+    description:
+      'A premium car rental site for Bali with private drivers, published rates, availability by date, and online booking.',
+    technologies: ['Next.js', 'TypeScript', 'Tailwind', 'Supabase'],
+    links: {
+      preview: 'https://umoveid-edo.vercel.app',
+      github: '#',
+    },
+  },
 ] as const;
 
 export const experiencesData = [
